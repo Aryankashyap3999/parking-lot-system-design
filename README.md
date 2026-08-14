@@ -1,23 +1,26 @@
-# Requirement analysis for parking lot problem
+# Parking Lot System Design
 
--> Design a parking lot system that can hold N cars/bikes
--> Parking lot has a unique number associated with it and it decided by the distance it is far  from entry and start with 1.
--> Automated ticketing
--> When a car come we take it's registration number and color of the car and assign a lot to it.
--> Once the car leave we marked that lot avaliable again
--> A bike be parked in any nearest empty spot.
--> Whereas a car can be only parked in the nearest empty car spot.
--> There are configurable number of slots for electric cars and bikes.
--> On exit user should be able to pay via cash, card or fasttag.
--> Supports for multiple floors.
--> Pricing per hour diff for bikes and cars.
+## Requirement Analysis
 
-# Functional requirement 
+Design a parking lot system with the following capabilities:
 
--> Given a vehicle, we should be able to park it and get the ticket.
--> Given a vehicle, we should able to unpark it and pay.
--> Given a spot, you are able to find the parked vehicle in it.
--> Given the vehicle number, find the spot in which it is parked.
--> Return registration number of all cars of a particular color.
--> Return all spot/slot number where a given color of cars are parked.
+- Hold **N** cars and bikes.
+- Each parking lot has a unique number determined by its distance from the entry point, starting at **1**.
+- **Automated ticketing** — no human intervention at entry/exit.
+- On entry: capture the vehicle's registration number and color, then assign a parking slot.
+- On exit: mark the assigned slot as available again.
+- **Bikes** can be parked in the nearest empty spot (any type).
+- **Cars** can only be parked in the nearest empty **car** spot.
+- Configurable number of slots for electric cars and bikes.
+- On exit, support payment via **cash**, **card**, or **FastTag**.
+- Support **multiple floors**.
+- **Hourly pricing** differs for bikes and cars.
 
+## Functional Requirements
+
+- Given a vehicle, park it and issue a ticket.
+- Given a vehicle, unpark it and process payment.
+- Given a spot, find the parked vehicle in it.
+- Given a vehicle registration number, find the spot where it is parked.
+- Return registration numbers of all cars of a particular color.
+- Return all spot/slot numbers where cars of a given color are parked.
